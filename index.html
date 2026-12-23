@@ -10,7 +10,6 @@
   <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script src="main.js" defer></script>
-  <script type="module" src="vendor/model-viewer.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -160,12 +159,7 @@
       <p class="big">Something is coming…</p>
       <p class="tease">Stay tuned in February</p>
       <div class="loader" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i></div>
-      <model-viewer class="trophy" src="trophy.glb" alt="The Aula Cup trophy: a graphite wedge with three glowing green chevrons, marked Spring 2027"
-        camera-orbit="-32deg 74deg auto" field-of-view="26deg" rotation-per-second="18deg" auto-rotate-delay="0"
-        interaction-prompt="none" disable-zoom disable-pan disable-tap environment-image="trophy-light.hdr" tone-mapping="neutral" exposure="1"
-        shadow-intensity="1.2" shadow-softness="1" loading="lazy" reveal="auto">
-        <img slot="poster" class="trophy-poster" src="trophy-poster.webp" width="720" height="880" alt="The Aula Cup trophy">
-      </model-viewer>
+      <img class="trophy" src="trophy.webp" width="596" height="909" loading="lazy" alt="The Aula Cup trophy: an outlined wedge with three green chevrons, marked Spring 2027">
     </section>
 
     <section class="wrap" aria-labelledby="support-title">

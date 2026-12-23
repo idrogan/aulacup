@@ -51,14 +51,3 @@ for (const el of [...buttons, ...cities]) {
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') select(null);
 });
-
-// The trophy turns once every 20 seconds, or rests at three-quarters for reduced motion.
-const trophy = document.querySelector('.trophy');
-function turnTrophy() {
-  trophy.toggleAttribute('auto-rotate', !reduceMotion.matches);
-  if (reduceMotion.matches) trophy.resetTurntableRotation?.();
-}
-if (trophy) {
-  turnTrophy();
-  reduceMotion.addEventListener('change', turnTrophy);
-}
